@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "GMaps Lead Scraper",
+  "version": "3.1.1",
+  "description": "Collect business name, phone, address, email and website live while you scroll Google Maps. No Google API.",
+  "minimum_chrome_version": "123",
+  "permissions": ["storage", "unlimitedStorage"],
+  "host_permissions": ["https://*/*", "http://*/*"],
+  "icons": { "16": "icon16.png", "48": "icon48.png", "128": "icon128.png" },
+  "action": { "default_title": "GMaps Lead Scraper", "default_popup": "popup.html" },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.google.com/maps*"],
+      "js": ["hook.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    },
+    {
+      "matches": ["https://www.google.com/maps*"],
+      "js": ["parser.js", "content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

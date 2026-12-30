@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GMaps Lead Scraper</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icon48.png" alt="" width="32" height="32">
+    <h1>Maps Leads</h1>
+    <span id="live" hidden>LIVE</span>
+    <div class="actions">
+      <button id="toggle" class="filled">Start</button>
+      <button id="csv" class="tonal" disabled>Export CSV</button>
+      <button id="clear" class="text" disabled>Clear</button>
+    </div>
+  </header>
+
+  <dl class="stats">
+    <div><dd id="cLeads">0</dd><dt>Leads</dt></div>
+    <div><dd id="cPhones">0</dd><dt>Phones</dt></div>
+    <div><dd id="cEmails">0</dd><dt>Emails</dt></div>
+    <div><dd id="cSites">0</dd><dt>Websites</dt></div>
+  </dl>
+
+  <p id="status" role="status">Loading…</p>
+  <div id="progress" hidden></div>
+  <p id="ticker" hidden>Waiting for new results…</p>
+
+  <main id="scroller" tabindex="0" aria-label="Leads table">
+    <table>
+      <colgroup><col style="width:34px"><col style="width:130px"><col style="width:122px"><col style="width:132px"><col style="width:114px"><col></colgroup>
+      <thead><tr><th>#</th><th>Business</th><th>Phone no.</th><th>Address</th><th>Email</th><th>Website</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <p id="empty">No leads yet.<br>Search in Google Maps, click Start, then scroll the results with your mouse wheel.</p>
+  </main>
+  <script src="popup.js"></script>
+</body>
+</html>
