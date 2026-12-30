@@ -199,3 +199,7 @@ There is no build step. The extension is plain JavaScript, HTML and CSS.
 Google's terms restrict automated collection of Maps content. Many countries also have rules about contacting people and storing their data. You are responsible for how you use this tool and the leads you collect.
 
 This project is not made by, linked to or approved by Google. "Google Maps" is a trademark of Google LLC.
+
+## License
+
+[MIT](LICENSE). You can use, change and share this project for free, also in paid work. Keep the license text with it. It comes with no warranty.
